@@ -18,7 +18,7 @@ and applies your own rules and frequency settings. See [Rules](https://github.co
 
 ## The main window
 
-<img width="1182" height="778" alt="overview" src="https://github.com/user-attachments/assets/9e1713b8-4a1f-48da-9073-50a3ab80c954" />
+<img width="1182" alt="The main window" src="https://github.com/user-attachments/assets/9e1713b8-4a1f-48da-9073-50a3ab80c954" />
 
 **Top bar**
 
