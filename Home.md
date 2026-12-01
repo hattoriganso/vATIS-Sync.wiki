@@ -72,5 +72,5 @@ that airport. It shows this strip in a corner of the screen instead:
   and stops asking about that airport until you stop and restart the sync.
 
 **Later** hides the strip for 3 minutes by default (1 to 30, in **Settings**). Other airports keep syncing while one
-waits. A runway change is never written without your approval, and no setting changes that. See
-[Approving changes](https://github.com/hattoriganso/vATIS-Sync/blob/main/docs/approval.md).
+waits. A runway change is never written without your approval, and no setting changes that. See 
+[[Approving changes|Approving-changes]]
